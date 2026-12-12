@@ -9,5 +9,5 @@ if not exist "%TOOLS%\git\cmd\git.exe" (
 set "FLUTTER_ROOT=%TOOLS%\flutter"
 set "PUB_CACHE=%TOOLS%\pub-cache"
 set "PATH=%TOOLS%\git\cmd;%TOOLS%\flutter\bin;%TOOLS%\python;%TOOLS%\python\Scripts;%PATH%"
-cd /d "%~dp0"
+cd git clone https://github.com/611411026-design/flutter2026_115_1.git"%~dp0"
 cmd /k
